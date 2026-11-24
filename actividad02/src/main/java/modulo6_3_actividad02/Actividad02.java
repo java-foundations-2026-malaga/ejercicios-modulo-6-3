@@ -8,10 +8,10 @@ public class Actividad02 {
         int total = 0;
         while (true) {
             int value = input.nextInt();
-            total += value;
             if (value == 999) {
                 break;
             }
+            total += value;
         }
         System.out.println("Suma: " + total);
     }
